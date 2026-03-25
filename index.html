@@ -1,0 +1,124 @@
+<!DOCTYPE html> <!-- Indica al navegador que estamos usando HTML5 -->
+
+<html lang="es"> <!-- Abre el documento HTML y especifica que el idioma es español -->
+
+<head> <!-- Aquí van configuraciones de la página -->
+
+<meta charset="UTF-8"> <!-- Permite usar acentos, ñ y caracteres especiales -->
+
+<title>Mis Hobbies</title> <!-- Título que aparece en la pestaña del navegador -->
+
+<!-- Conectamos una fuente moderna desde Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<style> 
+/* Aquí empieza CSS, que sirve para darle estilo a la página */
+
+/* Estilo general del cuerpo de la página */
+body{
+    font-family: 'Poppins', sans-serif; /* Cambia la fuente a una más moderna */
+    background: linear-gradient(135deg,#5f2c82,#9b59b6); /* Fondo degradado morado */
+    color: white; /* Color del texto */
+    text-align: center; /* Centra el texto */
+    margin:0; /* Quita márgenes del navegador */
+    padding:20px; /* Espacio interno alrededor del contenido */
+}
+/* Estilo del título principal */
+h1{
+    background-color: rgba(0,0,0,0.3); /* Fondo oscuro transparente */
+    padding:15px; /* Espacio interno */
+    border-radius:10px; /* Bordes redondeados */
+}
+/* Estilo de cada sección de hobby */
+.hobby{
+    background-color: rgba(255,255,255,0.15); /* Fondo transparente claro */
+    margin:20px auto; /* Espacio entre secciones */
+    padding:20px; /* Espacio interno */
+    width:60%; /* Ancho de la sección */
+    border-radius:15px; /* Bordes redondeados */
+    box-shadow:0px 5px 10px rgba(0,0,0,0.3); /* Sombra para efecto elegante */
+    }
+
+    img, video{
+    max-width:100%; /* Hace que la imagen o video nunca sea más grande que su contenedor */
+    height:auto; /* Mantiene la proporción para que no se deformen */
+    border-radius:10px; /* Bordes redondeados para un estilo más moderno */
+    margin-top:10px; /* Espacio arriba de la imagen o video */
+}
+
+/* Estilo del pie de página */
+footer{
+    margin-top:40px; /* espacio entre el contenido y el pie de página */
+    padding:20px; /* espacio interno */
+    background-color: rgba(0,0,0,0.4); /* fondo oscuro transparente */
+    border-radius:10px; /* bordes redondeados */
+    font-size:14px; /* tamaño del texto */
+}
+
+</style>
+
+</head> <!-- Fin de configuraciones -->
+<body> <!-- Aquí empieza el contenido visible de la página -->
+
+<h1>Hobbies de Emily</h1> <!-- Título principal de la página -->
+
+<!-- Primera sección de hobby -->
+<div class="hobby"> <!-- Contenedor que agrupa el hobby -->
+
+<h2>Dibujar</h2> <!-- Subtítulo del hobby -->
+
+<p>Uno de mis hobbies favoritos es dibujar personajes y crear cómics, desde que tengo memoria puedo dibujar, es algo que me desconecta de todo, y que disfruto muchisimo.</p> <!-- Descripción -->
+
+<!-- Imagen sobre dibujo -->
+<img src="dibujO.PNG"> <!-- Imagen guardada en la misma carpeta -->
+
+</div> <!-- Fin del hobby -->
+
+<!-- Segundo hobby -->
+<div class="hobby">
+
+<h2>Escuchar música</h2>
+
+<p>Me gusta escuchar música, principalmente la que me acerca a Dios, en la siguiente imagen se muestra mi album favorito, Sol Detente, de Alvaro Lopez junto a Resq Band, un album con letras y composiciones musicales expectaculares.</p>
+
+<img src="musica.PNG">
+
+</div>
+
+<!-- Tercer hobby -->
+<div class="hobby">
+
+<h2>Leer cómics</h2>
+
+<p>Disfruto leer cómics e historias ilustradas, ahora que me encanta mucho Sonic the Hedgehog he estado leyendo comics acerca de el, uno de ellos es "Now What?" creado por la artista HonestlyNotGonnaLie, este comic ilustra la vida de los personajes de Sonic despues de haber derrotado al villano principal, Eggman. En la imagen se ve el reencuentro de Sonic y Amy despues de mucho tiempo .</p>
+
+<img src="comicS.jfif">
+
+</div>
+
+<!-- Cuarto hobby -->
+<div class="hobby">
+
+<h2>Ver videos de Sonic</h2>
+
+<p>Me gusta ver videos de Sonic porque pues es mi personaje favorito, en el siguiente video se muestra un edit de Sonic, exactamente del videojuego de Sonic Frontiers, que es uno de mis videojuegos favoritos de la franquicia</p>
+
+<!-- Video guardado en la computadora -->
+<video controls> <!-- controls agrega botones de play, pausa y volumen -->
+
+<source src="videosonic.mp4" type="video/mp4"> <!-- Archivo de video -->
+
+Tu navegador no soporta video <!-- Mensaje si el navegador no puede reproducirlo -->
+
+</video>
+
+</div>
+
+<footer>
+<p><strong>Autora:</strong> Emily Tórrez</p>
+<p><strong>Fecha de creación:</strong> 25 de marzo de 2026</p>
+<p>Proyecto de práctica de HTML - Ingeniería en Sistemas</p>
+</footer>
+
+</body>
+</html>
